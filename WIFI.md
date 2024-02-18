@@ -90,11 +90,11 @@
 
 Information of Wi-Fi networks
 
-![image](https://github.com/NANDITHA90/CYBER-LAB-5/assets/85455463/263dc578-0063-4dc0-be7f-a324420f4c41)
+> ![image](https://github.com/NANDITHA90/CYBER-LAB-5/assets/85455463/263dc578-0063-4dc0-be7f-a324420f4c41)
 
 Geographical location of a particular Wi-Fi network
 
-![image](https://github.com/NANDITHA90/CYBER-LAB-5/assets/85455463/656619bf-19e1-49ee-8487-eaebbd2f8736)
+> ![image](https://github.com/NANDITHA90/CYBER-LAB-5/assets/85455463/656619bf-19e1-49ee-8487-eaebbd2f8736)
 
 ### Inssider
 
