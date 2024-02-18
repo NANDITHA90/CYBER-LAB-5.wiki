@@ -1,6 +1,6 @@
 # WIFI
 
-## Learn the basic working of Wi-Fi and its types with various types of attacks on it.
+## Learn the Basic Working of Wi-Fi and its Types with various types of Attacks on it.
 
 ### BASICS
 
