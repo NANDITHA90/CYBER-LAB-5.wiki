@@ -67,6 +67,10 @@
 >    - `Password Cracking Attack` 
 >       - This attack involves using **various password cracking attacks** such as **Dictionary attacks** or **Brute Force attacks** to guess the Wi-Fi password to attack further after **getting access** to it.
 
+
+***
+
+
 ## Setting up and Configuring Wi-Fi adapter to monitor mode
 
 ![image](https://github.com/NANDITHA90/CYBER-LAB-5/assets/85455463/299384d1-02ac-44ca-800e-a368e344a0b9)
@@ -74,6 +78,10 @@
 ![image](https://github.com/NANDITHA90/CYBER-LAB-5/assets/85455463/1d4bf86c-3368-49c3-8c89-a20450385c0b)
 
 
+***
+
+
+## Perform Wi-Fi fingerprinting using Wigile, Inssider, and Kismet.
 
 
 
