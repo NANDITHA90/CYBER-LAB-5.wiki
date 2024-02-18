@@ -83,8 +83,20 @@
 
 ## Perform Wi-Fi fingerprinting using Wigile, Inssider, and Kismet.
 
+### WIGILE
 
+> - Wigile is a website and mobile app that allows users to find information and maps wireless networks.
+> - It provides information about the location, SSID, and signal strength of nearby Wi-Fi networks.
 
+Information of Wi-Fi networks
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-5/assets/85455463/263dc578-0063-4dc0-be7f-a324420f4c41)
+
+Geographical location of a particular Wi-Fi network
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-5/assets/85455463/656619bf-19e1-49ee-8487-eaebbd2f8736)
+
+### Inssider
 
 
 
