@@ -51,7 +51,21 @@
 >       - Projected to be the standard by 2024.
 >       - Should offer **better range**, **faster data rates** and **more connections** than its previous versions. 
 
+### ATTACKS
 
+> - Wi-Fi Attacks :
+>
+>    - `Denial-of-Service (DOS) Attack` 
+>       - DOS attack is **Flooding** the Wi-Fi network with **more no. of Requests**.
+>       - It **Overloads** the network and **prevents** the users from **accessing** it.
+>    - `Man-in-the-Middle (MITM) Attack` 
+>       - MitM attack **intercepts** the communication between **two devices**.
+>       - The **Attacker** **steals** the information acting as an **Eavesdropper**.
+>    - `Evil Twin Attack / Rogue Access Point Attack` 
+>       - This attack involves setting up a **fake access** point as a legitimate access point. 
+>       - So that user assumes fake access point as a **legitimate** one and **exposes** the information to the attacker.
+>    - `Password Cracking Attack` 
+>       - This attack involves using **various password cracking attacks** such as **Dictionary attacks** or **Brute Force attacks** to guess the Wi-Fi password to attack further after **getting access** to it.
 
 
 
