@@ -98,6 +98,17 @@ Geographical location of a particular Wi-Fi network
 
 ### Inssider
 
+> - inSSIDer is a **wireless** network scanner that can be used to **analyze** and troubleshoot Wi-Fi networks.
+> - It gives information about wireless networks such as signal strength, encryption, channels, and other network parameters.
+> - Feature :
+>    - Network Discovery
+>    - Signal Strength Mapping
+>    - Channel Utilization
+>    - Filtering and Sorting
+>    - Graphical Interface
+>    - Real-Time Monitoring
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-5/assets/85455463/f24be881-fb0f-4e47-b3d4-85fb2b8cae3d)
 
 
 
