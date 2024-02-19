@@ -96,7 +96,7 @@ Geographical location of a particular Wi-Fi network
 
 > ![image](https://github.com/NANDITHA90/CYBER-LAB-5/assets/85455463/656619bf-19e1-49ee-8487-eaebbd2f8736)
 
-### Inssider
+### INSSIDER
 
 > - inSSIDer is a **wireless** network scanner that can be used to **analyze** and troubleshoot Wi-Fi networks.
 > - It gives information about wireless networks such as signal strength, encryption, channels, and other network parameters.
