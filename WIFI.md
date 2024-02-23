@@ -110,7 +110,20 @@ Geographical location of a particular Wi-Fi network
 
 ![image](https://github.com/NANDITHA90/CYBER-LAB-5/assets/85455463/f24be881-fb0f-4e47-b3d4-85fb2b8cae3d)
 
+### KISMET
 
+> - Kismet is an open-source **wireless network detector**, **sniffer**, and **intrusion detection system**.
+> - It works with any `802.11` wireless network.
+> - It can be used for **packet sniffing**, **network traffic analysis**, and **wireless network monitoring**.
+> - It can **capture** and **analyze** wireless network traffic, including the contents of data packets.
+
+![Screenshot 2024-02-19 230315](https://github.com/NANDITHA90/CYBER-LAB-5/assets/85455463/2071b164-b1c0-4680-a70a-daf8e86f5f6b)
+
+![Screenshot 2024-02-19 230330](https://github.com/NANDITHA90/CYBER-LAB-5/assets/85455463/d6c26add-3ffd-4b1b-8dce-37dd5d297148)
+
+- Kismet 
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-5/assets/85455463/7d24b7a3-9af7-41d8-8bcd-daaba081157f)
 
 
 
