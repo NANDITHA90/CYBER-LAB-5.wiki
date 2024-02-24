@@ -73,6 +73,10 @@
 
 ## Setting up and Configuring Wi-Fi adapter to monitor mode
 
+![Screenshot 2024-02-24 105814](https://github.com/NANDITHA90/CYBER-LAB-5/assets/85455463/64e10400-2e0e-4946-9ea9-211e5a68c9a5)
+
+![Screenshot 2024-02-24 105826](https://github.com/NANDITHA90/CYBER-LAB-5/assets/85455463/2ec95ada-125e-42de-a68d-7a477e8ad269)
+
 ![image](https://github.com/NANDITHA90/CYBER-LAB-5/assets/85455463/299384d1-02ac-44ca-800e-a368e344a0b9)
 
 ![image](https://github.com/NANDITHA90/CYBER-LAB-5/assets/85455463/1d4bf86c-3368-49c3-8c89-a20450385c0b)
@@ -123,8 +127,11 @@ Geographical location of a particular Wi-Fi network
 
 - Kismet 
 
+![Screenshot 2024-02-24 105945](https://github.com/NANDITHA90/CYBER-LAB-5/assets/85455463/07b03da0-10db-4393-801d-7f1206fc8baf)
+
 ![image](https://github.com/NANDITHA90/CYBER-LAB-5/assets/85455463/7d24b7a3-9af7-41d8-8bcd-daaba081157f)
 
+![Screenshot 2024-02-24 015522](https://github.com/NANDITHA90/CYBER-LAB-5/assets/85455463/8d234122-ea49-4346-a1e3-9b40c25a0662)
 
 
 
