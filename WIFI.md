@@ -131,7 +131,8 @@ Geographical location of a particular Wi-Fi network
 
 ![image](https://github.com/NANDITHA90/CYBER-LAB-5/assets/85455463/7d24b7a3-9af7-41d8-8bcd-daaba081157f)
 
-![image](https://github.com/NANDITHA90/CYBER-LAB-5/assets/85455463/5ec900c0-ac4a-4e17-b154-0335830f4ac3)
+![image](https://github.com/NANDITHA90/CYBER-LAB-5/assets/85455463/61326375-7b9e-484a-88ed-a0f5b17d2fed)
+
 
 
 ***
