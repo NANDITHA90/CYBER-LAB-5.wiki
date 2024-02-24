@@ -131,7 +131,11 @@ Geographical location of a particular Wi-Fi network
 
 ![image](https://github.com/NANDITHA90/CYBER-LAB-5/assets/85455463/7d24b7a3-9af7-41d8-8bcd-daaba081157f)
 
-![Screenshot 2024-02-24 015522](https://github.com/NANDITHA90/CYBER-LAB-5/assets/85455463/8d234122-ea49-4346-a1e3-9b40c25a0662)
+![image](https://github.com/NANDITHA90/CYBER-LAB-5/assets/85455463/5ec900c0-ac4a-4e17-b154-0335830f4ac3)
+
+
+***
+
 
 ## Create an Access point with any Wi-Fi encryption standard and start testing the security of that connection using any Wi-Fi security testing tools, which should include (Aircrack-Ng, Wifite, not limited). Try to capture the 4-way handshake using these methods.
 
@@ -165,6 +169,10 @@ Geographical location of a particular Wi-Fi network
 
 ![image](https://github.com/NANDITHA90/CYBER-LAB-5/assets/85455463/2ff9a404-7e49-492a-aee2-dbef08bff53e)
 
+
+***
+
+
 ## After capturing the required files for testing, use dictionary generation and password cracking tools to crack the Wi-Fi password.
 
 ### Password cracking tool to crack the Wi-Fi password
@@ -194,6 +202,8 @@ Geographical location of a particular Wi-Fi network
 
 ![image](https://github.com/NANDITHA90/CYBER-LAB-5/assets/85455463/6aa23941-86d7-4f10-a382-1c47b0e87392)
 
+### (A) You must use an existing word file to crack the password
+
 - Using a FILE : 
 
   - File : `aircrack-ng WIFI.cap  -w /usr/share/wordlists/rockyou.txt`
@@ -205,6 +215,37 @@ Geographical location of a particular Wi-Fi network
 - `aircrack-ng testt.cap -w /usr/share/wordlists/rockyou.txt`
 
 ![image](https://github.com/NANDITHA90/CYBER-LAB-5/assets/85455463/11baed1e-dd89-4c25-88c8-2e966527e321)
+
+### (B) Also you have to create your dictionary file for cracking the passwords.
+
+Generating a Wordlist using Crunch
+
+> ![image](https://github.com/NANDITHA90/CYBER-LAB-5/assets/85455463/263f8690-d6b8-4cf3-bf58-8897879a5d00)
+
+
+
+***
+
+## Use Rouge AP (WifiPhisher) to create an Evil twin, perform a basic phishing attack using this rouge AP, and document the difference between the two attacks you have performed.
+
+- Using : Wifiphisher
+
+- Installation : 
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-5/assets/85455463/c5d0835e-8054-4a66-a80e-522d96e3d35d)
+
+- Activating : 
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-5/assets/85455463/eb50afda-1b81-43c6-a34a-edd73ae237dd)
+
+- Running : Wifiphisher 
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-5/assets/85455463/c9401f1d-b80f-4a2f-aabb-8bd3aace4976)
+
+
+***
+
+
 
 ## Learn the protocol level working of WPA3 and how it differs from WPA2.
 
