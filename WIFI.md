@@ -211,7 +211,7 @@ Geographical location of a particular Wi-Fi network
 
 - Earlier created Passphrase
 
-![image](https://github.com/NANDITHA90/CYBER-LAB-5/assets/85455463/8bba4d9a-eead-4100-963d-1e093ad01c0b)
+![image](https://github.com/NANDITHA90/CYBER-LAB-5/assets/85455463/ff6cc770-a263-4a0f-bd78-b9effcfe22b1)
 
 - `aircrack-ng testt.cap -w /usr/share/wordlists/rockyou.txt`
 
